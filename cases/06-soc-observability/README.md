@@ -19,7 +19,8 @@ compliance evidence.
 Zero open-source exporters used — every scrape path is custom Python
 code with full API coverage.
 
-![Dashboard](./screenshots/03-dashboard-overview-final.png)
+![Dashboard](./screenshots/03-bloque2-dashboard-overview-final.png)
+cases/06-soc-observability/screenshots/03-bloque2-dashboard-overview-final.png
 
 ---
 
